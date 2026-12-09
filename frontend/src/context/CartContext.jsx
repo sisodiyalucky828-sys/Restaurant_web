@@ -17,11 +17,11 @@ export const CartProvider = ({ children }) => {
     try {
       localStorage.setItem('velvet_brew_cart', JSON.stringify(cart));
     } catch (err) {
-      console.error('Failed to save cart to localStorage:', err);
+      console.error('Failed to save cart to localStorage:', err)
     }
   }, [cart]);
 
-  // Add item to cart
+  // Add item to cartj
   const addToCart = (item, quantity = 1) => {
     setCart((prev) => {
       const existingIndex = prev.findIndex((i) => i._id === item._id);
